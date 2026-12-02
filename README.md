@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/521ox/shadowrocket-config/main/peizhi.conf
 - **No policy groups**: all `PROXY` rules use the home-screen selected node. Pick a non-HK/CN node yourself when using foreign AI services.
 - **Foreign AI early `PROXY`**: OpenAI, Claude, Anthropic, Gemini, Copilot, plus `x.ai` / `grok.com`, before bulk Google / Microsoft lists. Entire **Google** list stays `PROXY`.
 - **China before Global**: overlapping domains stay `DIRECT`.
+- **Domestic app early `DIRECT`**: ByteDance / Douyin (`douyin.com`, `amemv.com`, `snssdk.com`, `pstatp.com`, `bytedance.com`, `byteimg.com`, `bytednsdoc.com`, `zjcdn.com`, `toutiao.com`, `ixigua.com`, `volces.com`, `volcengine.com`) and the four core Apple domains run before any remote list, so domestic apps keep working when a jsDelivr list fails to download.
 - **ChinaIPs** (CIDR `RULE-SET`, with `no-resolve` in the list) sits before `GEOIP,CN` as a second mainland-IP path when GeoIP alone is wrong.
 - **Remote lists** use [jsDelivr](https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/) CDN mirrors of blackmatrix7 `ios_rule_script` (same paths as GitHub raw; usually more reliable from mainland networks).
 - **SteamCN** = `DIRECT`; international **Steam** / **Game** = `PROXY`. Sony / Nintendo / Epic / Microsoft stay `DIRECT` (unchanged).
